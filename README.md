@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EditManageShop website
 
 This folder is a complete, self-contained static site for GitHub Pages.
@@ -118,3 +119,6 @@ version number in the filename, the page text and `README.txt` in step.
   ink `#111111`, canvas `#e9eae9`.
 - Screenshots are cropped 1748-pixel-wide PNGs captured from the real desktop
   build.
+=======
+# ngarsh_site
+>>>>>>> 746cce7d568081e62fd7d44b6134bed178359787
