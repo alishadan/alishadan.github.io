@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — EditManageShop</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <style>
+    .notfound {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 0;
+    }
+    .notfound-card {
+      max-width: 620px;
+      padding: 40px;
+      border: 2px solid var(--ink);
+      border-radius: 16px;
+      background: var(--surface);
+      box-shadow: 8px 8px 0 var(--ink);
+      text-align: center;
+    }
+    .notfound-card img {
+      width: 64px;
+      height: 64px;
+      margin-bottom: 18px;
+    }
+    .notfound-card h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2rem, 5vw, 2.8rem);
+    }
+    .notfound-card p {
+      margin: 0 auto 24px;
+      max-width: 34em;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .notfound-card .fa {
+      direction: rtl;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      color: var(--ink-soft);
+    }
+  </style>
+</head>
+<body>
+  <main class="notfound wrap">
+    <div class="notfound-card">
+      <img src="assets/icon.png" width="64" height="64" alt="">
+      <h1>Page not found</h1>
+      <p>This page does not exist. The download, features and screenshots are all on the home page.</p>
+      <p class="fa">این صفحه وجود ندارد. دانلود، امکانات و تصاویر در صفحهٔ اصلی هستند.</p>
+      <a class="btn btn-primary" href="./">Back to home</a>
+    </div>
+  </main>
+</body>
+</html>
