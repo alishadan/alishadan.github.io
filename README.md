@@ -20,7 +20,6 @@ assets/screenshots/            screenshots taken from the Windows build
 downloads/EditManageShop-1.0.0-win64.zip
                                the Windows app (exe + readme)
 .nojekyll                      tells Pages to serve the files as they are
-CNAME                          custom domain: ngarsh.ir
 ```
 
 `doc/` (singular) is the internal project documentation; `docs/` (plural) is
@@ -101,8 +100,11 @@ version number in the filename, the page text and `README.txt` in step.
 
 ## Custom domain and previews
 
-- **Custom domain:** `CNAME` here already contains `ngarsh.ir`. Keep the same
-  domain set in **Settings → Pages** (and in the repository's DNS records).
+- **Custom domain:** none is configured right now; the site is published at
+  `https://alishadan.github.io/`. To serve it at `ngarsh.ir` again, add a
+  `CNAME` file containing `ngarsh.ir`, point the domain's DNS at GitHub Pages,
+  and set the domain in **Settings → Pages**. GitHub then issues the TLS
+  certificate, after which **Enforce HTTPS** can be turned on.
 - **Canonical URL:** once the address is known, add
   `<link rel="canonical" href="https://example.com/">` to `index.html` and make
   the `og:image` / `twitter:image` values absolute URLs, because some social
