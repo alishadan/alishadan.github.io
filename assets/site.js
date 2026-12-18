@@ -134,7 +134,6 @@
     'footer.tagline': 'مدیریت سادهٔ فروشگاه، آفلاین و روی ویندوز.',
     'footer.linksTitle': 'میان‌برها',
     'footer.aboutTitle': 'درباره',
-    'footer.developer': 'این نرم‌افزار توسط علی شادان توسعه داده شده است.',
     'footer.emailLabel': 'ایمیل:',
     'footer.phoneLabel': 'تلفن:',
     'footer.messengersLabel': 'واتس‌اپ، تلگرام:',

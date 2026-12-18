@@ -1031,12 +1031,6 @@ li code {
   line-height: 1.7;
 }
 
-.footer-developer {
-  margin-top: 0;
-  color: #d3d8d3;
-  font-weight: 600;
-}
-
 .footer-contact {
   display: grid;
   gap: 6px;

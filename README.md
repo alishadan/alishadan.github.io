@@ -119,7 +119,7 @@ version number in the filename, the page text and `README.txt` in step.
   ink `#111111`, canvas `#e9eae9`.
 - Screenshots are cropped 1748-pixel-wide PNGs captured from the real desktop
   build.
-- The developer credit and contact details live in the footer's About column:
-  English in `index.html` (`footer.developer`, `footer.emailLabel`,
-  `footer.phoneLabel`, `footer.messengersLabel`, `footer.websiteLabel`), Persian
-  in `assets/site.js`.
+- The contact details live in the footer's About column: English in
+  `index.html` (`footer.emailLabel`, `footer.phoneLabel`,
+  `footer.messengersLabel`, `footer.websiteLabel`), Persian in
+  `assets/site.js`.
