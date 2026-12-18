@@ -1031,6 +1031,40 @@ li code {
   line-height: 1.7;
 }
 
+.footer-developer {
+  margin-top: 0;
+  color: #d3d8d3;
+  font-weight: 600;
+}
+
+.footer-contact {
+  display: grid;
+  gap: 6px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  color: #a9b0a9;
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+.footer-contact a,
+.footer-ltr {
+  color: #d3d8d3;
+  unicode-bidi: isolate;
+}
+
+.footer-contact a {
+  text-decoration: underline;
+  text-decoration-color: rgba(211, 216, 211, 0.45);
+  text-underline-offset: 3px;
+}
+
+.footer-contact a:hover {
+  color: #fff;
+  text-decoration-color: #fff;
+}
+
 .footer-title {
   margin: 0 0 14px;
   color: #fff;

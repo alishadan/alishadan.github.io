@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # EditManageShop website
 
 This folder is a complete, self-contained static site for GitHub Pages.
@@ -21,6 +20,7 @@ assets/screenshots/            screenshots taken from the Windows build
 downloads/EditManageShop-1.0.0-win64.zip
                                the Windows app (exe + readme)
 .nojekyll                      tells Pages to serve the files as they are
+CNAME                          custom domain: ngarsh.ir
 ```
 
 `doc/` (singular) is the internal project documentation; `docs/` (plural) is
@@ -101,8 +101,8 @@ version number in the filename, the page text and `README.txt` in step.
 
 ## Custom domain and previews
 
-- **Custom domain:** add a `CNAME` file here containing the domain, then set
-  the domain in **Settings → Pages**.
+- **Custom domain:** `CNAME` here already contains `ngarsh.ir`. Keep the same
+  domain set in **Settings → Pages** (and in the repository's DNS records).
 - **Canonical URL:** once the address is known, add
   `<link rel="canonical" href="https://example.com/">` to `index.html` and make
   the `og:image` / `twitter:image` values absolute URLs, because some social
@@ -119,6 +119,7 @@ version number in the filename, the page text and `README.txt` in step.
   ink `#111111`, canvas `#e9eae9`.
 - Screenshots are cropped 1748-pixel-wide PNGs captured from the real desktop
   build.
-=======
-# ngarsh_site
->>>>>>> 746cce7d568081e62fd7d44b6134bed178359787
+- The developer credit and contact details live in the footer's About column:
+  English in `index.html` (`footer.developer`, `footer.emailLabel`,
+  `footer.phoneLabel`, `footer.messengersLabel`, `footer.websiteLabel`), Persian
+  in `assets/site.js`.
