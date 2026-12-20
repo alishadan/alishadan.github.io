@@ -117,8 +117,11 @@ version number in the filename, the page text and `README.txt` in step.
 - All English copy is in `index.html`; the Persian copy is the `FA` object in
   `assets/site.js`.
 - The language choice is stored under `editshop.site.lang` in localStorage.
-- Colours are defined once at the top of `assets/styles.css`: green `#2e7d32`,
-  ink `#111111`, canvas `#e9eae9`.
+- Colours are defined once at the top of `assets/styles.css`: canvas `#fbfbfb`,
+  ink `#161616`, muted `#6b6b6b`, hairlines `#e4e4e4`, accent blue `#2563eb`.
+- The layout follows a minimal terminal-style template (numbered sidebar,
+  monospace headings, hairline sections, dark download panel). Everything is
+  local: no web fonts, scripts or images are loaded from other sites.
 - Screenshots are cropped 1748-pixel-wide PNGs captured from the real desktop
   build.
 - The contact details live in the footer's About column: English in

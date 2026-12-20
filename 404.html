@@ -5,55 +5,75 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found — EditManageShop</title>
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#fbfbfb">
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="assets/icon.png">
   <link rel="stylesheet" href="assets/styles.css">
   <style>
-    .notfound {
-      min-height: 100vh;
+    .nf {
       display: grid;
       place-items: center;
-      padding: 32px 0;
+      min-height: 100vh;
+      padding: 40px 20px;
     }
-    .notfound-card {
-      max-width: 620px;
-      padding: 40px;
-      border: 2px solid var(--ink);
-      border-radius: 16px;
-      background: var(--surface);
-      box-shadow: 8px 8px 0 var(--ink);
-      text-align: center;
+    .nf-inner {
+      width: 100%;
+      max-width: 560px;
     }
-    .notfound-card img {
-      width: 64px;
-      height: 64px;
-      margin-bottom: 18px;
+    .nf-inner img {
+      display: block;
+      width: 34px;
+      height: 34px;
+      margin-bottom: 22px;
+      border-radius: 6px;
     }
-    .notfound-card h1 {
-      margin: 0 0 12px;
-      font-size: clamp(2rem, 5vw, 2.8rem);
-    }
-    .notfound-card p {
-      margin: 0 auto 24px;
-      max-width: 34em;
+    .nf-code {
+      margin: 0 0 14px;
       color: var(--muted);
-      line-height: 1.7;
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
     }
-    .notfound-card .fa {
+    .nf h1 {
+      margin: 0 0 18px;
+      font-family: var(--mono);
+      font-size: clamp(1.9rem, 6vw, 2.7rem);
+      font-weight: 400;
+      line-height: 1.15;
+      letter-spacing: -0.035em;
+    }
+    .nf p {
+      color: var(--muted);
+      font-size: 1.02rem;
+      line-height: 1.65;
+    }
+    .nf .fa {
+      margin-top: 12px;
       direction: rtl;
       font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-      color: var(--ink-soft);
+      line-height: 1.9;
+    }
+    .nf-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
     }
   </style>
 </head>
 <body>
-  <main class="notfound wrap">
-    <div class="notfound-card">
-      <img src="assets/icon.png" width="64" height="64" alt="">
+  <main class="nf">
+    <div class="nf-inner">
+      <img src="assets/icon.png" width="34" height="34" alt="">
+      <p class="nf-code">404 · EditManageShop</p>
       <h1>Page not found</h1>
       <p>This page does not exist. The download, features and screenshots are all on the home page.</p>
-      <p class="fa">این صفحه وجود ندارد. دانلود، امکانات و تصاویر در صفحهٔ اصلی هستند.</p>
-      <a class="btn btn-primary" href="./">Back to home</a>
+      <p class="fa" lang="fa" dir="rtl">این صفحه وجود ندارد. دانلود، امکانات و تصاویر در صفحهٔ اصلی هستند.</p>
+      <div class="nf-links">
+        <a class="btn btn-primary" href="./">Back to home</a>
+        <a class="btn btn-ghost" href="./#download">Download</a>
+      </div>
     </div>
   </main>
 </body>
