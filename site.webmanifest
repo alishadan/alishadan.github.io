@@ -1,0 +1,24 @@
+{
+  "name": "EditManageShop",
+  "short_name": "EditManageShop",
+  "description": "An offline Windows shop manager for products, stock, customers, suppliers and invoices, in English and Persian.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#fbfbfb",
+  "theme_color": "#161616",
+  "icons": [
+    {
+      "src": "assets/icon.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
